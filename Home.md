@@ -5,9 +5,12 @@
 * `/login <password>` - Cracked players need to use this to login
 * `/logout` - Cracked players can use this to logout (not really needed usually)
 * `/changepass <oldpass> <newpass>` - Cracked players can use this to change their password
+* `/2fa register` - Players can use this to enable discord 2fa on their account
+* `/2fa disable` - Players can use this to disable 2fa on their account
 
 ### Admin Commands
 #### Permission required is `adiauth.admin`
 * `/authreload` - Use this to reload the plugin, not recommended to use frequently.
 * `/forceunregister <playername>` - Use this to unregister a person from the server, what this effectively does is that it makes the person register again when he joins the next time
 * `/forcechangepass <username> <password>` - Use this to change the password of a cracked player
+* `/2fa forcedisable <playername>` - Use this to forcefully disable discord 2fa for a player
