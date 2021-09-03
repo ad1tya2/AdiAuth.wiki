@@ -14,3 +14,9 @@
 * `/forceunregister <playername>` - Use this to unregister a person from the server, what this effectively does is that it makes the person register again when he joins the next time
 * `/forcechangepass <username> <password>` - Use this to change the password of a cracked player
 * `/2fa forcedisable <playername>` - Use this to forcefully disable discord 2fa for a player
+
+
+### Converters/Importers
+Here you can see how to import the data from another plugin
+* #### Jpremium 
+  `/adiconvert jpremium host=YourdbHost.com password=dbPass username=dbUser database=jpremiumDbName`
