@@ -14,8 +14,8 @@
 * `/forceunregister <playername>` - Use this to unregister a person from the server, what this effectively does is that it makes the person register again when he joins the next time
 * `/forcechangepass <username> <password>` - Use this to change the password of a cracked player
 * `/2fa forcedisable <playername>` - Use this to forcefully disable discord 2fa for a player
-* `/checkuserdata <playername>` - Use this to check the data of a player (uuid, premium uuid, username, ipaddress, discord id)
-
+* `/checkuserdata <playername/ip Address>` - Use this to check the data of a player (uuid, premium uuid, username, ipaddress, discord id)
+* `/changeplayermode <player> <mode ('premium' or 'cracked')>` - Use this to change the player account mode of a user from cracked to premium, or premium to cracked.
 
 ### Converters/Importers
 Here you can see how to import the data from another plugin
